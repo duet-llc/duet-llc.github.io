@@ -45,6 +45,9 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   mask: url("/assets/images/logo.svg") center / contain no-repeat;
   mask-mode: alpha;
 }
+@media (forced-colors: active) {
+  .brand a::before { background-color: LinkText; }
+}
 .brand h1, .brand span { margin: 0; font-size: 2rem; font-weight: 700; }
 .home { text-align: center; }
 h1 { font-size: 2rem; line-height: 1.25; }
